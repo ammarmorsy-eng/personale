@@ -1,0 +1,25 @@
+body {
+    margin: 0;    
+}
+header {
+    background-color: darkslategray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 2vh;
+    padding-right: 2vh;
+    color: white;
+    height: 8vh;
+    /* fisso il menu sempre in altro */
+    position: sticky;
+    top: 0;
+}
+
+.hero {
+    height: 92vh;
+    background-color: forestgreen;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
